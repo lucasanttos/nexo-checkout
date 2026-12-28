@@ -1,0 +1,58 @@
+# Nexo Studio · Checkout
+
+Checkout responsivo de um curso digital fictício, criado para o desafio Front-end Júnior. A jornada apresenta o produto, coleta nome e e-mail, permite escolher a forma de pagamento e exibe o resultado da simulação.
+
+## Executar localmente
+
+Requisitos observados neste desenvolvimento: Node.js 24 e npm 11.
+
+```bash
+npm ci
+npm run dev
+```
+
+Abra o endereço exibido pelo Vite no terminal. Para gerar e visualizar a versão de distribuição
+
+```bash
+npm run build
+npm run preview
+```
+
+Para executar os testes
+
+```bash
+npm test
+```
+
+O arquivo `.env.example` informa que nenhuma variável é necessária nesta versão. Não há banco de dados, API própria ou Swagger UI. Esses itens não se aplicam ao escopo exclusivamente front-end.
+
+## Fluxo de pagamento e limitação
+
+A referência do [Juntos Se Faz](https://www.juntosefaz.com.br/gateway/docs) descreve uma API REST de staging, com respostas simuladas e sem persistência. A documentação consultada não identificou um SDK ou checkout hospedado oficialmente destinado ao navegador.
+
+Por isso, esta versão usa um **simulador local identificado**. Não há chamadas à gateway, transações reais nem integração homologada. A cobertura de integração externa exigida pelo desafio permanece pendente de um recurso client-side oficialmente disponibilizado ou confirmado pelo organizador.
+
+Para experimentar, preencha nome e e-mail fictícios, escolha Pix ou boleto e inicie o pagamento. Em **Recursos de demonstração**, selecione o resultado da próxima simulação para ver aprovação, pendência, recusa, falha ou cancelamento. Ao voltar, os dados permanecem no formulário durante a sessão da página.
+
+## Tecnologias e organização
+
+- React e TypeScript compõem a interface e os estados da jornada.
+- Vite executa o ambiente local e gera a distribuição.
+- CSS responsivo define a identidade visual e a adaptação para celular.
+- Vitest e Testing Library verificam a experiência dos componentes.
+- `src/App.tsx` reúne a jornada e seus componentes de interface.
+- `src/checkout.ts` contém catálogo, formatação, validação e simulador.
+- `src/ProductArt.tsx` contém a capa vetorial original do produto fictício.
+- `src/styles.css` contém os estilos e as regras responsivas.
+
+## Verificações realizadas
+
+O build TypeScript/Vite e sete testes automatizados passaram no ambiente local. Os testes cobrem validação, carregamento, retorno ao formulário e os cinco resultados simulados. A interface foi visualizada em 1440 × 900 e 390 × 844. A revisão dos princípios de interface está em [docs/experiencia.md](docs/experiencia.md).
+
+## Uso de inteligência artificial
+
+Foi utilizado Codex como apoio ao planejamento, à implementação dos componentes, aos estilos, aos testes e à documentação. A implementação foi conferida por execução do build e dos testes automatizados, além da inspeção visual das duas larguras. A integração externa não foi validada. O candidato deve revisar o código e estar preparado para explicar suas decisões na entrevista.
+
+## Entrega
+
+O projeto está preparado para publicação em um repositório GitHub. O endereço do repositório e o link de demonstração devem ser preenchidos após a publicação.
