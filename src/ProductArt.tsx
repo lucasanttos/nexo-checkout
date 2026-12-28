@@ -1,7 +1,7 @@
 // A arte vetorial faz parte da identidade visual do curso fictício.
 export function ProductArt() {
   return (
-    <svg className="product-art" viewBox="0 0 480 258" role="img" aria-label="Capa abstrata azul do curso Interface Lab">
+    <svg className="product-art" viewBox="0 0 480 258" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Capa abstrata azul do curso Interface Lab">
       <defs>
         <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
           <stop stopColor="#102668" />

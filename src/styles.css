@@ -102,8 +102,16 @@ h1, h2, p { margin: 0; }
   .header-inner { min-height: 62px; padding: 0 16px; }
   .page { padding: 22px 16px 26px; }
   .checkout-grid { grid-template-columns: 1fr; gap: 16px; }
-  .summary { grid-row: 1; }
-  .product-art { max-height: 210px; }
+  /* No celular, o resumo compacto deixa o formulário acessível logo no início. */
+  .summary { grid-row: 1; display: grid; grid-template-columns: 100px minmax(0, 1fr); align-items: center; }
+  .product-art { width: 100px; height: 76px; background: #234bc4; margin-left: 12px; border-radius: 8px; }
+  .summary .summary-body { padding: 14px 16px 14px 24px; }
+  .summary-label { margin-bottom: 3px; font-size: 11px; }
+  .summary h2 { font-size: 19px; }
+  .summary-body p { font-size: 12px; }
+  .summary .divider, .summary .price-row { display: none; }
+  .summary .total-row { border: 0; padding: 0; margin-top: 5px; font-size: 13px; }
+  .total-row strong:last-child { font-size: 17px; }
   .checkout-panel, .summary-body { padding: 20px; }
   .demo-badge { font-size: 11px; padding: 6px 8px; }
 }
