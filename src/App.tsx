@@ -58,6 +58,8 @@ export function App() {
   function backToCheckout() {
     setPhase('form')
     setStarted(false)
+    // Uma nova tentativa volta ao cenário padrão; o avaliador pode escolher outro.
+    setScenario('approved')
     requestAnimationFrame(() => nameRef.current?.focus())
   }
 
@@ -76,9 +78,9 @@ export function App() {
           <div><h1>Finalize sua compra</h1><p>Confira seu pedido e escolha como deseja pagar.</p></div>
         </div>
         <div className="steps" aria-label="Etapas do checkout">
-          <div className={phase === 'result' ? 'step done' : 'step active'}><span>{phase === 'result' ? <Check size={15} /> : '1'}</span> Dados e pagamento</div>
+          <div aria-current={phase !== 'result' ? 'step' : undefined} className={phase === 'result' ? 'step done' : 'step active'}><span>{phase === 'result' ? <Check size={15} /> : '1'}</span> Dados e pagamento</div>
           <div className="step-line" />
-          <div className={phase === 'result' ? 'step active' : 'step'}><span>2</span> Resultado</div>
+          <div aria-current={phase === 'result' ? 'step' : undefined} className={phase === 'result' ? 'step active' : 'step'}><span>2</span> Resultado</div>
         </div>
         <div className="checkout-grid">
           <section className="panel checkout-panel" aria-label="Checkout">
@@ -97,13 +99,13 @@ export function App() {
                 <div className="fields">
                   <div className="field">
                     <label htmlFor="name">Nome completo</label>
-                    <input ref={nameRef} id="name" autoComplete="name" placeholder="Como podemos chamar você?" value={details.name}
+                    <input ref={nameRef} id="name" required autoComplete="name" placeholder="Como podemos chamar você?" value={details.name}
                       onChange={e => update('name', e.target.value)} aria-invalid={!!errors.name} aria-describedby={errors.name ? 'name-error' : undefined} disabled={phase === 'loading'} />
                     {errors.name && <small id="name-error" className="error">{errors.name}</small>}
                   </div>
                   <div className="field">
                     <label htmlFor="email">E-mail</label>
-                    <input ref={emailRef} id="email" type="email" autoComplete="email" placeholder="voce@exemplo.com" value={details.email}
+                    <input ref={emailRef} id="email" type="email" required autoComplete="email" placeholder="voce@exemplo.com" value={details.email}
                       onChange={e => update('email', e.target.value)} aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} disabled={phase === 'loading'} />
                     {errors.email && <small id="email-error" className="error">{errors.email}</small>}
                   </div>
@@ -133,6 +135,7 @@ export function App() {
               <div className="summary-label">Resumo do pedido</div>
               <h2>{product.name}</h2>
               <p>{product.subtitle} · Curso digital</p>
+              <p className="product-description">{product.description}</p>
               <div className="divider" />
               <div className="price-row"><span>Subtotal</span><span>{formatPrice(product.price)}</span></div>
               <div className="price-row"><span>Taxas</span><span>{formatPrice(0)}</span></div>

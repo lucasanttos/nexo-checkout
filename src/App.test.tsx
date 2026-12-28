@@ -44,6 +44,11 @@ describe('Checkout', () => {
     await user.type(screen.getByLabelText('E-mail'), 'teste@exemplo.com')
     await user.click(screen.getByRole('button', { name: 'Iniciar pagamento' }))
     expect(await screen.findByRole('heading', { name: title })).toBeInTheDocument()
+    if (scenario === 'failed') {
+      await user.click(screen.getByRole('button', { name: 'Voltar ao checkout' }))
+      expect(screen.getByLabelText('Resultado da próxima simulação')).toHaveValue('approved')
+      expect(screen.getByLabelText('E-mail')).toHaveValue('teste@exemplo.com')
+    }
   })
 
   it('aceita espaços externos em dados válidos', () => {

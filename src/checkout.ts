@@ -2,6 +2,7 @@
 export const product = {
   name: 'Interface Lab',
   subtitle: 'Formação Front-end',
+  description: 'Curso prático de interfaces responsivas com React e TypeScript.',
   price: 149.9,
 } as const
 

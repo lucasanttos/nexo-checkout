@@ -77,6 +77,7 @@ h1, h2, p { margin: 0; }
 .summary-body { padding: 24px; }
 .summary-label { font-size: 12px; color: var(--blue); font-weight: 700; margin-bottom: 7px; }
 .summary h2 { font-size: 25px; }
+.summary-body .product-description { margin-top: 9px; }
 .summary .divider { margin: 20px 0; }
 .price-row, .total-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-variant-numeric: tabular-nums; }
 .price-row { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
@@ -109,6 +110,7 @@ h1, h2, p { margin: 0; }
   .summary-label { margin-bottom: 3px; font-size: 11px; }
   .summary h2 { font-size: 19px; }
   .summary-body p { font-size: 12px; }
+  .summary-body .product-description { display: none; }
   .summary .divider, .summary .price-row { display: none; }
   .summary .total-row { border: 0; padding: 0; margin-top: 5px; font-size: 13px; }
   .total-row strong:last-child { font-size: 17px; }
