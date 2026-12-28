@@ -67,7 +67,7 @@ export function App() {
       <header className="site-header">
         <div className="header-inner">
           <Brand />
-          <span className="demo-badge"><span /> Ambiente de demonstração</span>
+          <span className="demo-badge"><span /> Simulação local</span>
         </div>
       </header>
       <main className="page">
@@ -108,7 +108,7 @@ export function App() {
                   </div>
                 </div>
                 <div className="divider" />
-                <div className="section-title"><span className="section-icon"><Zap size={20} /></span><div><h2>Forma de pagamento</h2><p>Selecione uma opção para a demonstração.</p></div></div>
+                <div className="section-title"><span className="section-icon"><Zap size={20} /></span><div><h2>Forma de pagamento</h2><p>Simulação do fluxo proposto para a PagSmile.</p></div></div>
                 <fieldset className="methods" disabled={phase === 'loading'}>
                   <legend className="sr-only">Forma de pagamento</legend>
                   {([['pix', 'Pix', 'Transferência instantânea', Zap], ['boleto', 'Boleto', 'Pagamento por boleto', FileText]] as const).map(([value, label, description, Icon]) => (

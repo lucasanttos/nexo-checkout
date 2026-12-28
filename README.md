@@ -28,9 +28,9 @@ O arquivo `.env.example` informa que nenhuma variável é necessária nesta vers
 
 ## Fluxo de pagamento e limitação
 
-A referência do [Juntos Se Faz](https://www.juntosefaz.com.br/gateway/docs) descreve uma API REST de staging, com respostas simuladas e sem persistência. A documentação consultada não identificou um SDK ou checkout hospedado oficialmente destinado ao navegador.
+A gateway escolhida é a **PagSmile**. A [referência oficial do Payin](https://docs.pagsmile.com/reference/payin) documenta o All-In-One Checkout. A [criação do checkout](https://docs.pagsmile.com/reference/payin/checkout-page) utiliza uma operação de API que exige credenciais da aplicação e uma URL de notificação, e retorna uma URL de checkout hospedado.
 
-Por isso, esta versão usa um **simulador local identificado**. Não há chamadas à gateway, transações reais nem integração homologada. A cobertura de integração externa exigida pelo desafio permanece pendente de um recurso client-side oficialmente disponibilizado ou confirmado pelo organizador.
+O enunciado proíbe servidor próprio. A referência consultada não confirmou um fluxo completo de criação do pagamento exclusivamente no navegador. Por isso, esta versão usa um **simulador local identificado**. Não há chamadas à PagSmile, transações reais nem integração homologada. A integração externa permanece pendente de confirmação de um recurso client-side pelo organizador.
 
 Para experimentar, preencha nome e e-mail fictícios, escolha Pix ou boleto e inicie o pagamento. Em **Recursos de demonstração**, selecione o resultado da próxima simulação para ver aprovação, pendência, recusa, falha ou cancelamento. Ao voltar, os dados permanecem no formulário durante a sessão da página.
 
@@ -55,4 +55,4 @@ Foi utilizado Codex como apoio ao planejamento, à implementação dos component
 
 ## Entrega
 
-O projeto está preparado para publicação em um repositório GitHub. O endereço do repositório e o link de demonstração devem ser preenchidos após a publicação.
+Repositório público em [GitHub](https://github.com/lucasanttos/nexo-checkout). O link de demonstração ainda não foi publicado.
