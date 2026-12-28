@@ -20,7 +20,7 @@ Repositório GitHub · https://github.com/lucasanttos/nexo-checkout
 
 Gateway escolhida · PagSmile. Demonstração local identificada; integração externa pendente de confirmação do fluxo oficial para navegador.
 
-Link da aplicação · [opcional]
+Link da aplicação · https://nexo-checkout.vercel.app
 
 Link de demonstração · [opcional]
 
