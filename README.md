@@ -30,7 +30,9 @@ O arquivo `.env.example` informa que nenhuma variável é necessária nesta vers
 
 A gateway escolhida é a **PagSmile**. A [referência oficial do Payin](https://docs.pagsmile.com/reference/payin) documenta o All-In-One Checkout. A [criação do checkout](https://docs.pagsmile.com/reference/payin/checkout-page) utiliza uma operação de API que exige credenciais da aplicação e uma URL de notificação, e retorna uma URL de checkout hospedado.
 
-O enunciado proíbe servidor próprio. A referência consultada não confirmou um fluxo completo de criação do pagamento exclusivamente no navegador. Por isso, esta versão usa um **simulador local identificado**. Não há chamadas à PagSmile, transações reais nem integração homologada. A integração externa permanece pendente de confirmação de um recurso client-side pelo organizador.
+O enunciado proíbe servidor próprio. A referência consultada não confirmou um fluxo completo de criação do pagamento exclusivamente no navegador. Por isso, esta versão usa um **simulador local identificado**. Não há chamadas à PagSmile, transações reais nem integração homologada.
+
+Em resposta à consulta sobre o desafio, a organização confirmou que a demonstração com mock identificado pode ser entregue quando a integração exige operações exclusivas de backend. O simulador desta versão demonstra a jornada nessas condições.
 
 Para experimentar, preencha nome e e-mail fictícios, escolha Pix ou boleto e inicie o pagamento. Em **Recursos de demonstração**, selecione o resultado da próxima simulação para ver aprovação, pendência, recusa, falha ou cancelamento. Ao voltar, os dados permanecem no formulário durante a sessão da página.
 

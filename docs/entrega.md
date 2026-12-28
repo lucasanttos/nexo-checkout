@@ -6,7 +6,7 @@ O repositório público contém a interface e o simulador local. A integração 
 
 O [checkout oficial da PagSmile](https://docs.pagsmile.com/reference/payin/checkout-page) descreve uma operação de criação que retorna a URL hospedada. O desafio limita a solução ao navegador.
 
-Pergunte ao organizador se existe um fluxo oficial de sandbox utilizável exclusivamente pelo navegador e se a demonstração local documentada atende ao critério quando esse fluxo não está disponível.
+A organização confirmou que o mock identificado é permitido quando a integração exige operações exclusivas de backend. A confirmação não garante uma pontuação específica.
 
 ## Modelo de resposta
 
