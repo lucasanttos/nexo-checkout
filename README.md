@@ -53,7 +53,9 @@ O build TypeScript/Vite e sete testes automatizados passaram no ambiente local. 
 
 ## Uso de inteligência artificial
 
-Foi utilizado Codex como apoio ao planejamento, à implementação dos componentes, aos estilos, aos testes e à documentação. A implementação foi conferida por execução do build e dos testes automatizados, além da inspeção visual das duas larguras. A integração externa não foi validada. O candidato deve revisar o código e estar preparado para explicar suas decisões na entrevista.
+Utilizei o Codex como apoio ao planejamento, à implementação dos componentes, à estilização, aos testes e à documentação. Usei a ferramenta para estruturar a jornada de checkout, preparar os estados da interface e criar os testes de componentes.
+
+A validação incluiu a execução do build, sete testes automatizados e a inspeção visual em duas larguras de tela. Não realizei integração externa com a PagSmile. Mantive a simulação identificada conforme a orientação da organização.
 
 ## Entrega
 
