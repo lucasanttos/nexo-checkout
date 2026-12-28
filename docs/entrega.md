@@ -1,6 +1,6 @@
 # Preparação da entrega
 
-O repositório público contém a interface e o simulador local. A integração externa com a PagSmile ainda não foi validada.
+O repositório público contém a interface e o simulador local. A aplicação não realiza chamadas externas à PagSmile.
 
 ## Confirmação com a organização
 
@@ -18,7 +18,7 @@ Nome completo · [preencher]
 
 Repositório GitHub · https://github.com/lucasanttos/nexo-checkout
 
-Gateway escolhida · PagSmile. Demonstração local identificada; integração externa pendente de confirmação do fluxo oficial para navegador.
+Gateway e recurso client-side utilizado · Escolhi a PagSmile e utilizei um simulador local identificado. A criação do checkout documentado exige uma operação de API com credenciais e URL de notificação. Como o desafio proíbe servidor próprio, segui a orientação recebida para esse cenário.
 
 Link da aplicação · https://nexo-checkout.vercel.app
 

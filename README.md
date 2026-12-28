@@ -55,7 +55,7 @@ O build TypeScript/Vite e sete testes automatizados passaram no ambiente local. 
 
 Utilizei o Codex como apoio ao planejamento, à implementação dos componentes, à estilização, aos testes e à documentação. Usei a ferramenta para estruturar a jornada de checkout, preparar os estados da interface e criar os testes de componentes.
 
-A validação incluiu a execução do build, sete testes automatizados e a inspeção visual em duas larguras de tela. Não realizei a integração externa com a PagSmile porque a criação do checkout hospedado descrita na documentação exige credenciais da aplicação e uma URL de notificação. Como o desafio proíbe um servidor próprio e não identifiquei um fluxo completo exclusivo do navegador, optei pelo simulador local identificado, conforme a orientação da organização.
+A revisão assistida incluiu a conferência dos componentes, das validações e dos estados da jornada. A validação incluiu a execução do build, sete testes automatizados e a inspeção visual em duas larguras de tela. Não realizei a integração externa com a PagSmile porque a criação do checkout hospedado descrita na documentação exige credenciais da aplicação e uma URL de notificação. Como o desafio proíbe um servidor próprio e não identifiquei um fluxo completo exclusivo do navegador, optei pelo simulador local identificado, conforme a orientação da organização.
 
 ## Entrega
 
