@@ -4,7 +4,7 @@ import { formatPrice, product, simulatePayment, validateDetails, type Details, t
 import { ProductArt } from './ProductArt'
 
 const results = {
-  approved: { title: 'Pagamento aprovado', text: 'Sua compra de demonstração foi confirmada.', icon: CheckCircle2 },
+  approved: { title: 'Simulação aprovada', text: 'O cenário de aprovação foi exibido com sucesso.', icon: CheckCircle2 },
   pending: { title: 'Pagamento pendente', text: 'A confirmação ainda está em andamento na simulação.', icon: Clock3 },
   declined: { title: 'Pagamento recusado', text: 'A simulação recusou o pagamento. Você pode tentar novamente.', icon: CircleAlert },
   failed: { title: 'Falha no pagamento', text: 'Ocorreu uma falha na simulação. Tente novamente.', icon: CircleAlert },
@@ -87,6 +87,7 @@ export function App() {
                 <div className={'result-icon ' + (outcome === 'approved' ? 'positive' : '')}><ResultIcon size={30} /></div>
                 <h2 ref={resultRef} tabIndex={-1}>{results[outcome].title}</h2>
                 <p>{results[outcome].text}</p>
+                <p>Forma selecionada · {method === 'pix' ? 'Pix' : 'Boleto'}</p>
                 <div className="result-note">Resultado simulado · Nenhum valor foi cobrado.</div>
                 <button className="secondary-button" onClick={backToCheckout}><ArrowLeft size={17} /> Voltar ao checkout</button>
               </div>

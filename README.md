@@ -56,3 +56,5 @@ Foi utilizado Codex como apoio ao planejamento, à implementação dos component
 ## Entrega
 
 Repositório público em [GitHub](https://github.com/lucasanttos/nexo-checkout). O link de demonstração ainda não foi publicado.
+
+O [modelo de entrega](docs/entrega.md) reúne os campos solicitados pelo organizador.
